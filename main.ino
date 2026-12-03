@@ -28,7 +28,7 @@ const float SIT_KNEE[4]   = {  20,  20,  20,  20 };   // 몸을 바닥에 내리
 
 const float DORI_ANGLE = 32.0;  // 도리도리 크기(도)
 const int   DORI_TIMES = 5;     // 도리도리 횟수 (왼쪽-오른쪽 한 번이 1회)
-const float BACK_RATIO = 0.3;    // 뒷다리 움직임 비율 - 작을수록 앞쪽(머리)만 흔들림
+const float BACK_RATIO = 1.0;    // 뒷다리 움직임 비율 - 작을수록 앞쪽(머리)만 흔들림
 const int   DORI_MS    = 220;   // 한쪽으로 돌리는 시간(ms) - 작을수록 빠름
 const int   REPEAT     = 3;     // 전체 반복 횟수
 
@@ -105,5 +105,6 @@ void setup() {
 void loop() {
   // 서 있는 자세로 멈춤
 }
+
 
 
